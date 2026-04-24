@@ -1,12 +1,11 @@
 # 🏠 Housing Price Prediction Web App
-### AIWebPredictionAppUsingPython
 ## 📸 Screenshots
 
 ### 🧾 Input Form
 
 Below is the user input interface where features like area, bedrooms, and amenities are entered:
 
-![Input Screenshot](screenshots/input.png)
+![Input Screenshot](input.png)
 
 ---
 
@@ -14,7 +13,7 @@ Below is the user input interface where features like area, bedrooms, and amenit
 
 After clicking the **Predict** button, the model returns the estimated house price:
 
-![Output Screenshot](screenshots/output.png)
+![Output Screenshot](output.png)
 
 
 ##  Overview
@@ -98,7 +97,7 @@ Built using Streamlit.
 ---
 ##  Project Structure
 ```
-AIWebPredictionAppUsingPython/
+HousePrediction/
 │
 ├── Housing.csv
 ├── Data_Preprocessing_Model_Training.ipynb
@@ -114,27 +113,14 @@ AIWebPredictionAppUsingPython/
 
 ## 🚀 How to Run
 
-### 1. Clone Repository
 
-```
-git clone --depth 1 https://github.com/Avdgq2577/AIWebPredictionAppUsingPython.git
-cd /AIWebPredictionAppUsingPython
-```
-
-### 2. Create Virtual Environment
-
-```
-python3 -m venv projectenv
-source projectenv/bin/activate
-```
-
-### 3. Install Dependencies
+### 1. Install Dependencies
 
 ```
 pip install -r requirements.txt
 ```
 
-### 4. Train Model (Optional)
+### 2. Train Model (Optional)
 
 Run the notebook:
 
@@ -142,7 +128,7 @@ Run the notebook:
 jupyter notebook
 ```
 
-### 5. Run Web App
+### 3. Run Web App
 
 ```
 streamlit run app.py
